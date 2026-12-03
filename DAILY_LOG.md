@@ -17,6 +17,14 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 
 ## 📝 Daily Entries
 
+### 📅 Entry — 2026-12-03
+- **Topic / Focus:** Updated Learning/Paper 2/Module 8/, Learning/Paper 2/Module 7/, Learning/Paper 1/Paper_Exam_Prep/Phase 1/logical_trick.ipynb
+- **Files Updated:**
+  - `Learning/Paper 1/Paper_Exam_Prep/Phase 1/logical_trick.ipynb`
+  - `Learning/Paper 2/Module 7/`
+  - `Learning/Paper 2/Module 8/`
+---
+
 ### 📅 Entry — 2026-11-24
 - **Topic / Focus:** "Completed PSQL Basics"
 - **Files Updated:**
