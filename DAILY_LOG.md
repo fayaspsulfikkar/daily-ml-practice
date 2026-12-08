@@ -17,6 +17,26 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 
 ## 📝 Daily Entries
 
+### 📅 Entry — 2026-12-08
+- **Topic / Focus:** Updated Titanic_cleaned, Learning/Paper 2/Module 8/Data Transformation/, Learning/Paper 2/Module 8/Data Preparation/small_revision.ipynb, Learning/Paper 2/Module 8/Data Cleaning/reports/Titanic_validated.csv, Learning/Paper 2/Module 8/Data Cleaning/reports/Titanic_final_cleaned.csv, Learning/Paper 2/Module 8/Data Cleaning/reports/Titanic_deduplicated.csv, Learning/Paper 2/Module 8/Data Cleaning/reports/Titanic_cleaned.csv, Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_7_final_data_validation.ipynb, Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_6_data_consistency.ipynb, Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_5_outlier_identification.ipynb, Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_4_invalid_entries.ipynb, Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_3_ fixing_duplicates.ipynb, Learning/Paper 2/Module 8.zip, Learning/Paper 2/Module 8/Data Cleaning/reports/train_cleaned.csv, Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_2_missing_values_cleaning.ipynb
+- **Files Updated:**
+  - `Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_2_missing_values_cleaning.ipynb`
+  - `Learning/Paper 2/Module 8/Data Cleaning/reports/train_cleaned.csv`
+  - `Learning/Paper 2/Module 8.zip`
+  - `Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_3_ fixing_duplicates.ipynb`
+  - `Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_4_invalid_entries.ipynb`
+  - `Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_5_outlier_identification.ipynb`
+  - `Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_6_data_consistency.ipynb`
+  - `Learning/Paper 2/Module 8/Data Cleaning/notebooks/part_7_final_data_validation.ipynb`
+  - `Learning/Paper 2/Module 8/Data Cleaning/reports/Titanic_cleaned.csv`
+  - `Learning/Paper 2/Module 8/Data Cleaning/reports/Titanic_deduplicated.csv`
+  - `Learning/Paper 2/Module 8/Data Cleaning/reports/Titanic_final_cleaned.csv`
+  - `Learning/Paper 2/Module 8/Data Cleaning/reports/Titanic_validated.csv`
+  - `Learning/Paper 2/Module 8/Data Preparation/small_revision.ipynb`
+  - `Learning/Paper 2/Module 8/Data Transformation/`
+  - `Titanic_cleaned`
+---
+
 ### 📅 Entry — 2026-12-04
 - **Topic / Focus:** "Learning Data Wrangling"
 - **Files Updated:**
