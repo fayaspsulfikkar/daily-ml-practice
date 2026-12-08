@@ -18,6 +18,17 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 ## 📝 Daily Entries
 
 ### 📅 Entry — 2026-12-08
+- **Topic / Focus:** "Data Integration"
+- **Files Updated:**
+  - `Learning/Paper 2/Module 8.zip`
+  - `Learning/Paper 2/Module 8/Feature Preparation/Norebooks/feature_transformation.ipynb`
+  - `Titanic_cleaned`
+  - `Learning/Paper 2/Module 8/Data Integration/`
+  - `Learning/Paper 2/Module 8/Feature Preparation/Notebooks/`
+  - `Learning/Paper 2/Module 8f.zip`
+---
+
+### 📅 Entry — 2026-12-08
 - **Topic / Focus:** Data Wranging
 - **Files Updated:**
   - `Learning/Paper 2/Module 8/Data Transformation/Notebooks/transforming.ipynb`
