@@ -17,6 +17,12 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 
 ## 📝 Daily Entries
 
+### 📅 Entry — 2026-12-09
+- **Topic / Focus:** "Hand On Practice"
+- **Files Updated:**
+  - `Learning/Paper 2/Module 8/Hand On Pracice/`
+---
+
 ### 📅 Entry — 2026-12-08
 - **Topic / Focus:** "Data Integration"
 - **Files Updated:**
