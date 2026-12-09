@@ -18,6 +18,14 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 ## 📝 Daily Entries
 
 ### 📅 Entry — 2026-12-09
+- **Topic / Focus:** Data cleaning, type conversin
+- **Files Updated:**
+  - `Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/Data Cleaning.ipynb`
+  - `Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/Data type conversion.ipynb`
+  - `Learning/Paper 2/Module 8/Hand On Pracice/Reports/`
+---
+
+### 📅 Entry — 2026-12-09
 - **Topic / Focus:** "Hand On Practice"
 - **Files Updated:**
   - `Learning/Paper 2/Module 8/Hand On Pracice/`
