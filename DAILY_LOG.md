@@ -18,6 +18,15 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 ## 📝 Daily Entries
 
 ### 📅 Entry — 2026-12-09
+- **Topic / Focus:** "Hands on Task"
+- **Files Updated:**
+  - `Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/C_Missing_Value_Treatment_Q17_Q20.ipynb`
+  - `Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/Duplicate and invalid records.ipynb`
+  - `Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/Missing-value treatment.ipynb`
+  - `Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/Outliers using IQR.ipynb`
+---
+
+### 📅 Entry — 2026-12-09
 - **Topic / Focus:** Data cleaning, type conversin
 - **Files Updated:**
   - `Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/Data Cleaning.ipynb`
