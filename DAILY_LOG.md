@@ -17,6 +17,13 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 
 ## 📝 Daily Entries
 
+### 📅 Entry — 2026-12-10
+- **Topic / Focus:** Updated Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/Numerical transformations.ipynb, Learning/Paper 2/Module 8/Hand On Pracice.zip
+- **Files Updated:**
+  - `Learning/Paper 2/Module 8/Hand On Pracice.zip`
+  - `Learning/Paper 2/Module 8/Hand On Pracice/Notebooks/Numerical transformations.ipynb`
+---
+
 ### 📅 Entry — 2026-12-09
 - **Topic / Focus:** "Hands on Task"
 - **Files Updated:**
