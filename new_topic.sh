@@ -13,7 +13,7 @@ WEEK_INPUT="$1"
 TOPIC_INPUT="$2"
 
 if [ -z "$WEEK_INPUT" ]; then
-    read -r -p "👉 Enter Week folder (e.g. 'Week 4' or 'Pyhton Basics/Week 4'): " WEEK_INPUT
+    read -r -p "👉 Enter Module folder (e.g. 'Learning/Paper 2/Module 09'): " WEEK_INPUT
 fi
 
 if [ -z "$TOPIC_INPUT" ]; then

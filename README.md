@@ -21,17 +21,20 @@ Welcome to my personal Machine Learning & Python learning repository! This repo 
 
 ## 🗺️ Learning Roadmap & Progress Tracker
 
-| Week | Primary Focus Area | Key Topics Covered | Status |
+| Module | Primary Focus Area | Key Topics Covered | Status |
 |:---:|---|---|:---:|
-| **Week 1** | **Python Core Fundamentals** | Syntax, Data Types, If-Else, Loops, Functions, Lists | ✅ Completed |
-| **Week 2** | **Intermediate Python & OOP** | OOP (Classes/Objects), Comprehensions, Lambda, Modules & Packages | ✅ Completed |
-| **Week 3** | **Data Science Foundation** | NumPy Matrices, Pandas DataFrames, Matplotlib Visuals, Titanic EDA | 🔄 In Progress |
+| **Module 01** | **Python Core Fundamentals** | Syntax, Data Types, Conditionals, Loops, Lists, Functions | ✅ Completed |
+| **Module 02** | **Intermediate Python & OOP** | OOP, Comprehensions, Lambda, Modules & Packages, File Handling | ✅ Completed |
+| **Module 03** | **Data Science Foundation** | NumPy Arrays, Pandas DataFrames, Matplotlib Visuals, Titanic EDA | ✅ Completed |
+| **Module 04** | **Statistics & Probability** | Descriptive Stats, Probability, Bayes' Rule, Distributions, Correlation | ✅ Completed |
+| **Module 05** | **Linear Algebra & Calculus** | Vectors, Matrices, SVD, Derivatives, Gradient Descent | ✅ Completed |
+| **Module 06** | **SQL Fundamentals** | Databases, Tables, Constraints, CRUD, Joins, Aggregations | ✅ Completed |
+| **Module 07** | **Advanced SQL** | Subqueries, CTEs, Window Functions, Procedures, Transactions, Indexing | ✅ Completed |
+| **Module 08** | **Data Preparation & Feature Engineering** | Data Cleaning, Integration, Transformations, Feature Preparation | 🔄 In Progress |
 
 ---
 
 ## 📂 Repository Structure
-
-This repository is structured to support **multiple learning topics per week**, keeping exercises and notes organized:
 
 ```text
 ├── DAILY_LOG.md                 # Daily study journal & habit tracker
@@ -43,16 +46,28 @@ This repository is structured to support **multiple learning topics per week**, 
 │   ├── TOPIC_NOTES_TEMPLATE.md  # Template for topic-specific notes
 │   └── DAILY_LOG_TEMPLATE.md    # Template for daily journal entries
 │
-├── Pyhton Basics/               # Core Python & Foundation modules
-│   ├── Week 1/                  # Syntax, loops, functions, lists
-│   ├── Week 2/                  # OOP, modules, comprehensions
-│   ├── Week3/                   # Data manipulation & analysis
-│   │   ├── NumPy/               # NumPy array practice
-│   │   ├── Pandas/              # DataFrame exploration & Titanic dataset
-│   │   └── MatPlotLib/          # Intro to data visualization
-│   └── python login/            # Mini application practice
+├── Learning/                    # Structured curriculum modules & exam prep
+│   ├── Paper 1/
+│   │   ├── Module 01/           # Python fundamentals
+│   │   ├── Module 02/           # Intermediate Python, OOP, modules & packages
+│   │   ├── Module 03/           # NumPy, Pandas & Matplotlib
+│   │   ├── Module 04/           # Statistics, probability & distributions
+│   │   ├── Module 05/           # Linear algebra, calculus & optimization
+│   │   └── Exam Prep/           # Phase 1–3 paper exam preparation
+│   └── Paper 2/
+│       ├── Module 06/           # SQL fundamentals
+│       ├── Module 07/           # Advanced SQL
+│       └── Module 08/           # Data preparation & feature engineering
 │
-└── Exam_Reviews/                # Weekly assessments & review notebooks
-    └── Week2/                   # Comprehensive review & test problems
+└── Reviews/                     # Module & paper assessments
+    ├── Module 01/
+    ├── Module 02/
+    ├── Module 03/
+    ├── Module 04/
+    ├── Module 05/
+    ├── Module 06/
+    ├── Module 07/
+    ├── Module 08/
+    └── Paper 1/
 ```
 
