@@ -17,6 +17,15 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 
 ## 📝 Daily Entries
 
+### 📅 Entry — 2026-12-17
+- **Topic / Focus:** Updated Learning/Paper 2/Module 09/Hands_on_practice/revision/datas/, Learning/Paper 2/Module 09/Hands_on_practice/revision/04_live_practical.ipynb, Learning/Paper 2/Module 09/Hands_on_practice/02_bank_marketing/02_bank_marketing_eda.ipynb, Learning/Paper 2/Module 09/Hands_on_practice/01_auto_mpg/01_auto_mpg_eda.ipynb
+- **Files Updated:**
+  - `Learning/Paper 2/Module 09/Hands_on_practice/01_auto_mpg/01_auto_mpg_eda.ipynb`
+  - `Learning/Paper 2/Module 09/Hands_on_practice/02_bank_marketing/02_bank_marketing_eda.ipynb`
+  - `Learning/Paper 2/Module 09/Hands_on_practice/revision/04_live_practical.ipynb`
+  - `Learning/Paper 2/Module 09/Hands_on_practice/revision/datas/`
+---
+
 ### 📅 Entry — 2026-12-16
 - **Topic / Focus:** Updated Learning/Paper 2/Module 09/Hands_on_practice/
 - **Files Updated:**
