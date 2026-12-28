@@ -1,0 +1,135 @@
+SELECT *
+FROM shop_orders;
+
+SELECT city,
+		COUNT(*) AS total_orders,
+		AVG(quantity * unit_price) AS gross_value
+FROM shop_orders
+WHERE status = 'Delivered'
+GROUP BY city
+HAVING COUNT(*) >= 25
+	AND AVG(quantity * unit_price) > 6000
+ORDER BY gross_value DESC;
+
+
+SELECT  city,
+		COUNT(*) AS total_orders,
+		COUNT(*) FILTER (WHERE discount_pct IS NULL) AS unkown_discount,
+		COUNT(*) FILTER (WHERE discount_pct = 0) AS zero_discount
+FROM shop_orders
+GROUP BY city;
+
+
+SELECT  product,
+		SUM(quantity) AS total_units,
+		SUM(unit_price) AS total_sales,
+		total_units * total_sales AS gross_value
+FROM shop_orders
+GROUP BY product
+HAVING total_units > 60
+AND gross_value > 90000;
+
+
+
+
+SELECT product,
+       SUM(quantity) AS total_units,
+       SUM(quantity * unit_price) AS gross_value
+FROM shop_orders
+GROUP BY product
+HAVING SUM(quantity) > 60
+   AND SUM(quantity * unit_price) > 90000;
+
+
+
+SELECT 
+	product,
+	SUM(quantity) AS total_quantity,
+	SUM(quantity * unit_price) AS gross_sales
+FROM shop_orders
+WHERE status = 'Delivered'
+GROUP BY product
+HAVING SUM(quantity) > 60
+	AND SUM(quantity * unit_price) > 90000;
+
+
+SELECT product,
+       SUM(quantity) AS total_units,
+       SUM(quantity * unit_price) AS gross_sales
+FROM shop_orders
+WHERE status = 'Delivered'
+GROUP BY product
+HAVING SUM(quantity) >= 60
+   AND SUM(quantity * unit_price) > 90000
+ORDER BY gross_sales DESC;
+
+
+
+
+SELECT 
+	product,
+	COUNT(*) FILTER (WHERE status = 'Delivered') AS delivered_orders,
+	SUM(quantity * unit_price) AS gross_sales
+FROM shop_orders
+GROUP BY product; 
+
+
+
+SELECT 
+	product,
+	COUNT(*) AS delivered_orders,
+	SUM (quantity * unit_price) AS gross_value
+FROM shop_orders
+WHERE status = 'Delivered'
+GROUP BY product;
+
+
+
+SELECT
+	product,
+	COUNT(*) FILTER(WHERE status = 'Delivered') AS total_delivered,
+	SUM(quantity * unit_price) as total_sales
+FROM shop_orders
+GROUP BY product
+HAVING total_delivered;
+
+
+SELECT 
+	product,
+	COUNT(*)AS total_delivered,
+	SUM(quantity * unit_price) AS gross_sales
+FROM shop_orders
+WHERE status = 'Delivered'
+GROUP BY product
+HAVING COUNT(*) >= 25
+	AND SUM(quantity * unit_price) > 90000
+ORDER BY gross_sales DESC;
+
+
+
+
+CREATE DATABASE college_db;
+ 	
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		

@@ -1,0 +1,18 @@
+{
+  "date_started": "2026-12-24",
+  "status": "awaiting_answer",
+  "current_question": 1,
+  "prompt": "A shop has four orders with discount_pct values NULL, 0, 10 and 20. Predict COUNT(*), COUNT(discount_pct) and AVG(discount_pct). Explain how NULL and zero affect the average.",
+  "hints_used": 0,
+  "answers": [],
+  "score": null,
+  "session_minutes": 60,
+  "weights": {
+    "theory": 20,
+    "query_writing": 30,
+    "logic": 20,
+    "debugging": 15,
+    "design": 10,
+    "optimization": 5
+  }
+}

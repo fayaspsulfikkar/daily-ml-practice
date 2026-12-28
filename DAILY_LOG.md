@@ -17,6 +17,18 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 
 ## 📝 Daily Entries
 
+### 📅 Entry — 2026-12-28
+- **Topic / Focus:** "Practiced SQL and Data Preprocessing"
+- **Files Updated:**
+  - `Learning/Paper 1/Module 03/NumPy/intro_numpy.ipynb`
+  - `Learning/Paper 2/Module 09/Hands_on_practice/02_bank_marketing/02_bank_marketing_eda.ipynb`
+  - `Learning/Paper 2/Exam_Prep/`
+  - `Learning/Paper 2/Module 09/EDA Fundamentals, Descriptive & Univariate Analysis/Datasets/titanic.csv`
+  - `Learning/Paper 2/Module 09/Hands_on_practice/03_online_retail/revision.ipynb`
+  - `Reviews/Module 09/`
+  - `test.ipynb`
+---
+
 ### 📅 Entry — 2026-12-17
 - **Topic / Focus:** Updated Learning/Paper 2/Module 09/Hands_on_practice/revision/datas/, Learning/Paper 2/Module 09/Hands_on_practice/revision/04_live_practical.ipynb, Learning/Paper 2/Module 09/Hands_on_practice/02_bank_marketing/02_bank_marketing_eda.ipynb, Learning/Paper 2/Module 09/Hands_on_practice/01_auto_mpg/01_auto_mpg_eda.ipynb
 - **Files Updated:**

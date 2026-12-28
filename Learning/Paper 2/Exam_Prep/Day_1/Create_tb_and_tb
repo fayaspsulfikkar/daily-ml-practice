@@ -1,0 +1,177 @@
+CREATE TABLE departments(
+	department_id SERIAL PRIMARY KEY,
+	department_name VARCHAR(50) UNIQUE NOT NULL,
+	location VARCHAR(50) NOT NULL
+);
+
+
+
+
+CREATE TABLE students(
+	student_id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+	student_name VARCHAR(50) NOT NULL,
+	age INT CHECK (age >= 18),
+	email VARCHAR(100) UNIQUE,
+	marks INT CHECK(marks BETWEEN 0 AND 100),
+	department_id INT REFERENCES departments(department_id),
+	admission_date DATE NOT NULL DEFAULT CURRENT_DATE
+);
+
+
+
+INSERT INTO departments (department_name, location)
+VALUES 
+('Computer Science', 'Block A'),
+('Mathematics', 'Block B'),
+('Physics', 'Block C'),
+('Chemistry', 'Block D');
+
+
+
+SELECT *
+FROM departments;
+
+
+
+
+INSERT INTO students (student_id, student_name, age, marks, department_id)
+OVERRIDING SYSTEM VALUE
+VALUES
+    (101, 'Arjun', 21, 85, 1),
+    (102, 'Fayas', 22, 92, 1),
+    (103, 'Neha', 20, 76, 2),
+    (104, 'Rahul', 23, 45, 3),
+    (105, 'Anjali', 21, 88, 2),
+    (106, 'Vishnu', 19, 35, 1),
+    (107, 'Sneha', 22, NULL, 3),
+    (108, 'Akhil', 20, 67, NULL);
+
+
+SELECT *
+FROM students;
+
+
+
+SELECT *
+FROM students
+WHERE marks > 75;
+
+
+SELECT *
+FROM students
+WHERE age >= 20 AND age <= 22;
+
+
+SELECT *
+FROM students
+WHERE student_name LIKE 'A%';
+
+
+SELECT *
+FROM students
+WHERE marks IS NULL;
+
+
+SELECT *
+FROM students
+WHERE marks IS NOT NULL
+ORDER BY marks DESC
+LIMIT 3;
+
+
+ALTER TABLE students
+ADD COLUMN phone_number INT;
+
+SELECT *
+FROM students;
+
+
+UPDATE students
+SET marks = 55
+WHERE student_name = 'Rahul';
+
+SELECT *
+FROM students;
+
+
+SELECT *
+FROM departments;
+
+
+UPDATE students
+SET department_id = 2
+WHERE student_name = 'Akhil';
+
+
+SELECT *
+FROM students;
+
+
+DELETE FROM students
+WHERE marks < 40;
+
+
+SELECT *
+FROM students;
+
+
+
+SELECT AVG(marks) AS avg_marks
+FROM students;
+
+
+SELECT *,
+	AVG(marks) OVER() avg_marks
+FROM students;
+
+
+SELECT d.department_name, COUNT(s.*)
+FROM students AS s
+JOIN departments AS d
+ON s.department_id = d.department_id
+GROUP BY d.department_id;
+
+
+
+SELECT s.student_name, d.department_name
+FROM students AS s
+JOIN departments AS d
+ON s.department_id = d.department_id;
+
+
+
+SELECT *
+FROM departments;
+
+
+SELECT d.department_name
+FROM departments AS d
+LEFT JOIN students AS s
+ON s.department_id = d.department_id
+WHERE s.student_id IS NULL;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

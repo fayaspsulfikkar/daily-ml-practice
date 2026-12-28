@@ -1,0 +1,134 @@
+SELECT 
+	branch_id,
+	AVG(monthly_salary)
+FROM staff
+GROUP BY branch_id
+ORDER BY branch_id;
+
+
+SELECT
+	branch_id,
+	full_name,
+	AVG(monthly_salary) OVER(PARTITION BY branch_id) AS average_salary
+FROM staff;
+
+
+-------------------------------------------------------
+
+SELECT 
+	full_name,
+	monthly_salary,
+	AVG(monthly_salary) OVER() AS average_salary
+FROM staff;
+
+
+SELECT
+	full_name,
+	monthly_salary,
+	SUM(monthly_salary) OVER() AS total_salary
+FROM staff;
+
+
+
+SELECT
+	full_name,
+	COUNT(*) OVER() AS total_count
+FROM staff;
+
+
+-----------------------------------------------------------------------------------------------
+
+
+SELECT
+	*,
+	LAG(monthly_salary) OVER(
+		ORDER BY staff_id
+	)
+FROM staff;
+
+
+
+SELECT
+	*,
+	LEAD(monthly_salary) OVER(
+		ORDER BY staff_id
+	)
+FROM staff;
+
+
+
+SELECT
+	*,
+	LAG(monthly_salary ,2) OVER(
+		ORDER BY staff_id
+	) AS previous_salary
+FROM staff;
+
+
+SELECT
+	*,
+	LEAD(monthly_salary,1,0) OVER(
+		ORDER BY staff_id
+	) AS next_salary
+FROM staff;
+
+
+
+SELECT 
+	*,
+	monthly_salary - LAG(monthly_salary) OVER(
+		ORDER BY staff_id
+	) AS salary_difference
+FROM staff;
+
+
+SELECT
+	*,
+	LAG(monthly_salary,1,0) OVER(
+		PARTITION BY branch_id
+		ORDER BY staff_id
+	) AS branch_wise
+FROM staff;
+
+
+SELECT
+	*,
+	monthly_salary - LAG(monthly_salary) OVER(
+		PARTITION BY branch_id
+		ORDER BY staff_id
+	)
+FROM staff;
+
+
+--08
+
+
+WITH lag_salary AS (
+		SELECT
+			*,
+			LAG(monthly_salary) OVER(
+				PARTITION BY branch_id
+				ORDER BY staff_id
+			) AS previous_salary
+		FROM staff
+)
+SELECT *
+FROM lag_salary
+WHERE monthly_salary > previous_salary;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
