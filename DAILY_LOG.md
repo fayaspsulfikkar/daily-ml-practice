@@ -18,6 +18,14 @@ A daily log tracking concepts learned, notebooks practiced, code written, and ke
 ## 📝 Daily Entries
 
 ### 📅 Entry — 2026-12-30
+- **Topic / Focus:** "Paper 2 Review Completed"
+- **Files Updated:**
+  - `Learning/Paper 2/Exam_Prep/Paper2_Review_30Dec2026.ipynb`
+  - `Learning/Paper 2/Exam_Prep/Paper2_Review_30Dec2026.sql`
+  - `Reviews/Paper 2/`
+---
+
+### 📅 Entry — 2026-12-30
 - **Topic / Focus:** eda and sql practice
 - **Files Updated:**
   - `Learning/Paper 2/Exam_Prep/Data_wrangling/28_Dec_EDA.ipynb`
